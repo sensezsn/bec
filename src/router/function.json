@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "menus": [
+    {
+      "id": "tools",
+      "title": "实用工具",
+      "type": "group",
+      "expanded": true,
+      "children": [
+        {
+          "id": "transfer-pdf",
+          "title": "PDF合并工具",
+          "type": "function",
+          "route": "/transfer-pdf",
+          "description": "上传多个 PDF 并在浏览器中合并为一个文件"
+        },
+        {
+          "id": "ocr-extract",
+          "title": "英文印刷体 OCR 提取",
+          "type": "function",
+          "route": "/ocr-extract",
+          "description": "上传英文印刷体图片，提取正文文本并尽量忽略彩色标记"
+        }
+      ]
+    }
+  ]
+}
